@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Sadiya ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    overflow-x: hidden;
+}
+
+.screen {
+    min-height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    text-align: center;
+}
+
+.screen.active {
+    display: flex;
+}
+
+.card {
+    width: 100%;
+    max-width: 500px;
+    padding: 35px 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.16);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    background: white;
+    color: #ff4f81;
+    font-weight: bold;
+    margin: 8px;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.option {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    background: rgba(255,255,255,0.9);
+}
+
+.option.correct {
+    background: #8cffb0;
+    color: #08752c;
+}
+
+.option.wrong {
+    background: #ff9b9b;
+    color: #8b0000;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: float 5s linear forwards;
+    pointer-events: none;
+    z-index: 999;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.cake {
+    font-size: 90px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.final-message {
+    background: rgba(255,255,255,0.18);
+    padding: 20px;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+.small {
+    font-size: 14px;
+    opacity: 0.85;
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     SCREEN 1
+========================= -->
+
+<section class="screen active" id="screen1">
+
+    <div class="card">
+
+        <div style="font-size:70px;">🎁</div>
+
+        <h1>Hey Sadiya ❤️</h1>
+
+        <p>
+            Ruko... ye normal birthday wish nahi hai.
+            Tumhare liye kuch chhota sa banaya hai.
+        </p>
+
+        <button onclick="nextScreen(2)">
+            Surprise kholo 💕
+        </button>
+
+        <p class="small">
+            Made with ❤️ by someone who is far away...
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     SCREEN 2
+========================= -->
+
+<section class="screen" id="screen2">
+
+    <div class="card">
+
+        <div class="cake">🎂
